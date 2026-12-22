@@ -365,6 +365,7 @@
   - WGRMCLoadoutGogglesBallisticGogglesRcmTint
   - WGRMCLoadoutGogglesSwatgoggles
   # WOLFGATE END
+  - WGLoadoutClothingEyesGlassesTsfmcPrescription # WOLFGATE(Clothing): Adding TSFMC prescription glasses to their loadouts
   fallbacks:
   - TsfmcHud
 
@@ -661,13 +662,14 @@
   - WGRMCLoadoutPatchPeace
   # WOLFGATE END
 
+  # WOLFGATE(Clothing) START: Modifying Brigmedic group to include prescription glasses.
 - type: loadoutGroup
   id: TsfmcBrigmedicGlasses
   name: loadout-group-contractor-glasses
-  hidden: true # No point in showing this, it gets auto-selected.
   minLimit: 1
   loadouts:
   - TsfmcMedSec
+  - ContractorClothingEyesPGlassesMedical
   fallbacks:
   - TsfmcMedSec
 
