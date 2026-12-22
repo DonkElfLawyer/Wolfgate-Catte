@@ -72,7 +72,7 @@
   loadouts:
   - WGPdvJarrahMedSecHud
   - WGPdvJarrahMedicalHud
-  - ContractorClothingEyesPGlassesMedical
+  - WGLoadoutGlassesMedicalPrescription
   fallbacks:
   - WGPdvJarrahMedSecHud
 
