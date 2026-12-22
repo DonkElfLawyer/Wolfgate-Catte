@@ -672,6 +672,7 @@
   - ContractorClothingEyesPGlassesMedical
   fallbacks:
   - TsfmcMedSec
+  # WOLFGATE END
 
 - type: loadoutGroup
   id: TsfmcHead
