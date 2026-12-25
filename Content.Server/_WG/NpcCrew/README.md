@@ -134,6 +134,7 @@ hull clearance. Slots move and rotate with the leader, and escorts match its hea
 the slot when resuming an interrupted escort. Connected escorts and their protected ships share incoming hull
 and shield attacks across crew groups and companies. This includes an uncrewed protected freighter and chained
 escorts; temporary evasion and losing a captain or pilot do not break the assignment while other crew survive.
+A crewman who takes the helm over during an attack goes on with the fight (`WGCaptainSystem.TakeOver`).
 Explicit replacement orders, pausing, skipping or cancelling the escort end its membership. Formation ships
 are excluded from gunner targets and protected from crew cannon fire, including shield capacity. Follow Grid remains the simpler
 proximity-following order and does not join this defensive alliance. Weapon locks alone do not trigger hostility.
@@ -504,7 +505,8 @@ it: the dead who can be brought back and hearts in arrest, then the unconscious,
 anyone who called for help, and anyone lying in a bed that heals. A paramedic takes anyone not yet in a bed, and those
 in beds with minor injuries; a surgeon works the beds. `WGCrewMayTreatEvent` on the home grid lets the ship refuse
 someone (ShipCommand refuses the barred and the crew's attackers), and a medic never treats whoever attacked him. On a
-ship with no command he doesn't treat his faction's enemies either, so a crew leaves a boarder it shot where he lies.
+ship with no command he doesn't treat his faction's enemies either, so a crew leaves a boarder it shot where he lies, nor
+an NPC whose side is the one with the quarrel, so a trader's medic leaves dead Reavers alone.
 Each step reads the patient as they are and is a do-after the medic stands still for: shock a heart that can be
 restarted (`WolfmedRevivalSystem.TryDefibrillate`; a paramedic gives three shocks on the spot), CPR for an arrest
 that can't, a tourniquet on a limb's undressable bleed, gauze on any other bleed, an emergency medipen for the
